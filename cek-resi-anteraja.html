@@ -4,79 +4,146 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230b5ed7'/%3E%3Cpath d='M12 4l7 4v8l-7 4-7-4V8z' fill='none' stroke='%23ffb347' stroke-width='2'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Cek Resi AnterAja", "url": "https://cekresi.eu.cc/cek-resi-anteraja.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"}, "description": "Cek resi dan lacak paket semua ekspedisi Indonesia gratis: JNE, J&T Express, SiCepat, AnterAja, Pos Indonesia, TIKI, Ninja Xpress, Lion Parcel, ID Express, Shopee Express dan lainnya."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://cekresi.eu.cc/"}, {"@type": "ListItem", "position": 2, "name": "Cek Resi AnterAja", "item": "https://cekresi.eu.cc/cek-resi-anteraja.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bagaimana cara cek resi AnterAja?", "acceptedAnswer": {"@type": "Answer", "text": "Masukkan nomor resi AnterAja pada kolom di atas (ekspedisi AnterAja sudah terpilih otomatis), klik CEK RESI SEKARANG, lalu status resmi paket tampil di halaman tracking resmi AnterAja."}}, {"@type": "Question", "name": "Seperti apa format nomor resi AnterAja?", "acceptedAnswer": {"@type": "Answer", "text": "Format nomor resi AnterAja: 14 digit angka diawali 1000. Pastikan diketik persis tanpa spasi seperti yang tertera di struk atau aplikasi belanja."}}, {"@type": "Question", "name": "Kenapa resi AnterAja saya belum terlacak?", "acceptedAnswer": {"@type": "Answer", "text": "Resi baru membutuhkan waktu beberapa jam untuk tercatat setelah paket diserahkan ke AnterAja. Periksa kembali ejaan nomor resi, lalu coba lagi beberapa saat kemudian."}}, {"@type": "Question", "name": "Apakah cek resi di sini gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ya, gratis dan tanpa login. Status paket bersumber langsung dari situs resmi ekspedisi sehingga selalu terbaru."}}]}]}</script>
 <style>
-:root{--blue:#0b5ed7;--navy:#062a5e;--orange:#ff7a00;--ink:#17202b;--mut:#5b6b7f;--bg:#f4f7fc;--line:#e2e9f4;--rad:16px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:var(--bg);color:var(--ink);line-height:1.6}
+:root{--blue:#2563eb;--cyan:#22d3ee;--violet:#7c3aed;--orange:#ff7a00;--amber:#ffb347;--ink:#0f172a;--mut:#5b6b7f;--bg:#eef2f9;--line:#e2e9f4;--rad:20px;--shadow:0 24px 60px rgba(2,20,60,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:radial-gradient(1100px 500px at 85% -5%,#dbeafe 0,transparent 60%),radial-gradient(900px 480px at -10% 22%,#ede9fe 0,transparent 55%),var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
 a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
-.topbar{position:sticky;top:0;z-index:20;background:rgba(6,42,94,.92);backdrop-filter:blur(8px);color:#fff}
-.topbar-in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
-.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:19px;letter-spacing:.2px}.logo:hover{text-decoration:none}
-.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--orange),#ffb347);display:grid;place-items:center;flex:none}
-.logo small{display:block;font-size:11px;font-weight:600;color:#bcd6ff;letter-spacing:.4px}
-.topnav{margin-left:auto;display:flex;gap:18px;font-size:14px;font-weight:600}.topnav a{color:#dbe9ff}
-.hero{background:linear-gradient(160deg,#041c40 0%,var(--navy) 45%,var(--blue) 100%);color:#fff;padding:44px 16px 84px;text-align:center;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:auto -120px -220px auto;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,0,.35),transparent 65%)}
-.hero:after{content:"";position:absolute;inset:-180px auto auto -120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(80,170,255,.35),transparent 65%)}
-.hero-in{position:relative;z-index:1;max-width:820px;margin:0 auto}
-.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 14px;border-radius:999px;font-size:13px;font-weight:600}
-h1{font-size:clamp(28px,5.4vw,44px);line-height:1.18;margin:16px 0 10px;font-weight:850}
-h1 .hl{color:#ffb347}.hero p.sub{font-size:clamp(15px,2.6vw,18px);color:#d7e7ff;margin:0 auto;max-width:640px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
-.chips span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
-main{max-width:1080px;margin:0 auto;padding:0 16px 8px}
-.form-card{background:#fff;border-radius:20px;box-shadow:0 18px 44px rgba(6,42,94,.20);padding:24px;margin:-58px auto 26px;position:relative;z-index:2;max-width:820px}
-.form-card h2{margin:0 0 4px;font-size:20px}.form-card p.hint{margin:0 0 14px;color:var(--mut);font-size:14px}
-label{font-weight:700;font-size:14px;display:block;margin:12px 0 6px}
-.input-wrap{position:relative}.input-wrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#93a7bf}
-input,select{width:100%;padding:15px 14px;font-size:17px;border:2px solid var(--line);border-radius:12px;background:#fbfcfe;color:var(--ink)}
-input{padding-left:44px;letter-spacing:.4px}input:focus,select:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(11,94,215,.13)}
-.form-row{display:grid;grid-template-columns:1fr;gap:0}
-button.cta{width:100%;margin-top:18px;padding:16px;font-size:17px;font-weight:800;letter-spacing:.4px;background:linear-gradient(135deg,var(--orange),#ff9a2e);color:#fff;border:0;border-radius:12px;cursor:pointer;box-shadow:0 10px 22px rgba(255,122,0,.35);transition:transform .12s,box-shadow .12s}
-button.cta:hover{transform:translateY(-1px);box-shadow:0 14px 26px rgba(255,122,0,.42)}button.cta:active{transform:translateY(0)}
-.trust{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin-top:14px;color:var(--mut);font-size:13px}
+::selection{background:#fde68a}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(4,18,46,.72);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.topbar-in{max-width:1140px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:11px;color:#fff;font-weight:850;font-size:20px;letter-spacing:-.3px}.logo:hover{text-decoration:none}
+.logo-mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--orange),#ffb347 55%,#ffd166);display:grid;place-items:center;flex:none;box-shadow:0 10px 24px rgba(255,122,0,.45),inset 0 1px 0 rgba(255,255,255,.5);transform:rotate(-4deg);transition:transform .35s cubic-bezier(.2,1.6,.4,1)}
+.logo:hover .logo-mark{transform:rotate(6deg) scale(1.07)}
+.logo small{display:block;font-size:10.5px;font-weight:700;color:#93c5fd;letter-spacing:1.6px}
+.topnav{margin-left:auto;display:flex;gap:6px;font-size:14px;font-weight:650}
+.topnav a{color:#dbe9ff;padding:8px 14px;border-radius:999px;transition:.25s}.topnav a:hover{background:rgba(255,255,255,.13);color:#fff;text-decoration:none}
+.hero{background:linear-gradient(155deg,#020d24 0%,#062a5e 42%,#0b3f8f 72%,#1557c8 100%);color:#fff;padding:58px 16px 108px;text-align:center;position:relative;overflow:hidden;isolation:isolate}
+.mesh{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.75;will-change:transform}
+.b1{width:520px;height:520px;right:-140px;top:-220px;background:radial-gradient(circle at 35% 35%,rgba(255,150,40,.75),rgba(255,122,0,0) 65%);animation:drift 14s ease-in-out infinite alternate}
+.b2{width:460px;height:460px;left:-160px;bottom:-240px;background:radial-gradient(circle at 40% 40%,rgba(34,211,238,.65),rgba(34,211,238,0) 65%);animation:drift 18s ease-in-out infinite alternate-reverse}
+.b3{width:380px;height:380px;left:38%;top:-200px;background:radial-gradient(circle at 40% 40%,rgba(124,58,237,.55),rgba(124,58,237,0) 65%);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-46px,38px) scale(1.12)}}
+.hero-grid{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse 90% 80% at 50% 30%,#000 30%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse 90% 80% at 50% 30%,#000 30%,transparent 78%)}
+.hero-in{position:relative;max-width:860px;margin:0 auto}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);padding:7px 16px;border-radius:999px;font-size:13px;font-weight:650;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+h1{font-size:clamp(36px,7vw,62px);line-height:1.08;margin:20px 0 14px;font-weight:900;letter-spacing:-1.2px;text-wrap:balance}
+h1 .hl{background:linear-gradient(92deg,#ffb347,#ff7a00 45%,#ffd166 80%);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.hero p.sub{font-size:clamp(15.5px,2.7vw,19px);color:#cfe2ff;margin:0 auto;max-width:680px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:22px}
+.chips span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(8px);border-radius:999px;padding:7px 16px;font-size:13.5px;font-weight:650;transition:.25s}
+.chips span:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.cube-scene{width:118px;height:118px;margin:30px auto 2px;perspective:720px;position:relative}
+.cube{width:100%;height:100%;position:relative;transform-style:preserve-3d;animation:spin 13s linear infinite}
+@keyframes spin{from{transform:rotateX(-18deg) rotateY(0)}to{transform:rotateX(-18deg) rotateY(360deg)}}
+.face{position:absolute;inset:14px;border-radius:16px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:13px;letter-spacing:.6px;border:1px solid rgba(255,255,255,.4);box-shadow:inset 0 0 34px rgba(0,0,0,.22)}
+.face:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:16px;transform:translateX(-50%);background:rgba(255,255,255,.28)}
+.face:after{content:"";position:absolute;top:50%;left:0;right:0;height:16px;transform:translateY(-50%);background:rgba(255,255,255,.16)}
+.f-front{background:linear-gradient(145deg,#f59e0b,#ea580c);transform:translateZ(45px)}
+.f-back{background:linear-gradient(145deg,#2563eb,#1e40af);transform:rotateY(180deg) translateZ(45px)}
+.f-right{background:linear-gradient(145deg,#7c3aed,#5b21b6);transform:rotateY(90deg) translateZ(45px)}
+.f-left{background:linear-gradient(145deg,#0891b2,#155e75);transform:rotateY(-90deg) translateZ(45px)}
+.f-top{background:linear-gradient(145deg,#fbbf24,#d97706);transform:rotateX(90deg) translateZ(45px)}
+.f-bottom{background:linear-gradient(145deg,#334155,#0f172a);transform:rotateX(-90deg) translateZ(45px)}
+.cube-shadow{width:96px;height:18px;margin:8px auto 0;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.5),transparent 70%);animation:shadowp 3.25s ease-in-out infinite}
+@keyframes shadowp{0%,100%{transform:scaleX(1);opacity:.85}50%{transform:scaleX(.72);opacity:.5}}
+.route{max-width:640px;margin:14px auto 0;opacity:.95}
+.route path{stroke-dasharray:7 9;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+main{max-width:1140px;margin:0 auto;padding:0 16px 10px}
+.form-card{background:rgba(255,255,255,.88);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border:1px solid rgba(255,255,255,.85);border-radius:26px;box-shadow:var(--shadow),inset 0 1px 0 #fff;padding:28px;margin:-72px auto 30px;position:relative;z-index:3;max-width:860px}
+.form-card:before{content:"";position:absolute;inset:0;border-radius:26px;padding:1.5px;background:linear-gradient(140deg,rgba(255,179,71,.9),rgba(37,99,235,.35) 45%,rgba(124,58,237,.55));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.form-card h2{margin:0 0 4px;font-size:23px;font-weight:880;letter-spacing:-.4px}.form-card p.hint{margin:0 0 16px;color:var(--mut);font-size:14.5px}
+label{font-weight:750;font-size:14px;display:block;margin:12px 0 7px}
+.input-wrap{position:relative}.input-wrap svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:#93a7bf;transition:.25s}
+.input-wrap:focus-within svg{color:var(--orange);transform:translateY(-50%) scale(1.15)}
+input,select{width:100%;padding:16px 15px;font-size:17px;border:2px solid var(--line);border-radius:15px;background:#f8fafc;color:var(--ink);transition:.25s;appearance:none}
+input{padding-left:46px;letter-spacing:.5px;font-weight:600}input:focus,select:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 5px rgba(37,99,235,.14);transform:translateY(-1px)}
+.form-row{display:grid;grid-template-columns:1fr}
+button.cta{width:100%;margin-top:20px;padding:17px;font-size:17.5px;font-weight:900;letter-spacing:.5px;background:linear-gradient(120deg,#ff7a00,#ff9a2e 55%,#ffb347);background-size:180% 100%;color:#fff;border:0;border-radius:15px;cursor:pointer;box-shadow:0 14px 30px rgba(255,122,0,.42),inset 0 1px 0 rgba(255,255,255,.5);transition:.3s;position:relative;overflow:hidden}
+button.cta:after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-22deg);transition:left .65s ease}
+button.cta:hover{background-position:90% 0;transform:translateY(-2px);box-shadow:0 20px 38px rgba(255,122,0,.5)}button.cta:hover:after{left:130%}
+button.cta:active{transform:translateY(0) scale(.99)}
+.trust{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:center;margin-top:15px;color:var(--mut);font-size:13.5px;font-weight:600}
 #hasil{margin-top:6px}#hasil:empty{display:none}
-.result{border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px;background:#fbfcfe}
-.result h3{margin:0 0 6px;font-size:17px}.result p{margin:6px 0;color:var(--mut);font-size:14px}
-.res-item{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:10px}
+.result{border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px;background:linear-gradient(180deg,#fbfcfe,#f1f6ff);animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.result h3{margin:0 0 6px;font-size:17.5px}.result p{margin:6px 0;color:var(--mut);font-size:14px}
+.res-item{display:flex;flex-wrap:wrap;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:13px 15px;margin-top:10px;transition:.25s}
+.res-item:hover{transform:translateX(4px);box-shadow:0 10px 24px rgba(6,42,94,.1)}
 .res-item .grow{flex:1;min-width:180px}.res-item b{font-size:16px}.res-item small{color:var(--mut);display:block}
-.btn{display:inline-block;background:var(--blue);color:#fff!important;font-weight:700;padding:11px 18px;border-radius:10px;font-size:14px}.btn:hover{background:#0a4fb4;text-decoration:none}
-section.block{margin:34px 0}section.block>h2{font-size:clamp(21px,3.6vw,28px);margin:0 0 6px;font-weight:820}
-section.block>p.lead{color:var(--mut);margin:0 0 18px;max-width:760px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
-.courier{background:#fff;border:1px solid var(--line);border-radius:var(--rad);padding:18px 14px;text-align:center;color:var(--ink);transition:transform .12s,box-shadow .12s,border-color .12s;display:block}
-.courier:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(6,42,94,.13);border-color:#c4d8f5;text-decoration:none}
-.avatar{width:54px;height:54px;margin:0 auto 10px;border-radius:15px;display:grid;place-items:center;color:#fff;font-weight:850;font-size:14px;letter-spacing:.3px}
-.courier b{display:block;font-size:15px;line-height:1.3}.courier span{color:var(--blue);font-size:13px;font-weight:700}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.step{background:#fff;border:1px solid var(--line);border-radius:var(--rad);padding:20px}
-.step .num{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--blue),#3d8bff);color:#fff;font-weight:850;display:grid;place-items:center;margin-bottom:10px}
-.step h3{margin:0 0 6px;font-size:16px}.step p{margin:0;color:var(--mut);font-size:14px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--rad);padding:22px}
-.card p{color:#33465c}.card h2{margin-top:0}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin-bottom:10px}
-.faq summary{cursor:pointer;font-weight:700;padding:12px 0;list-style:none}.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";float:right;color:var(--orange);font-weight:850;font-size:19px}.faq details[open] summary:after{content:"–"}
-.faq p{margin:0 0 14px;color:#33465c}
-.crumbs{font-size:13px;color:#cfe2ff;margin-bottom:2px}.crumbs a{color:#fff;text-decoration:underline}
-.ad-slot{text-align:center;margin:22px auto;max-width:820px;overflow:hidden}
-footer{background:#041c40;color:#b9cfea;margin-top:44px;padding:36px 16px 26px}
-.foot-in{max-width:1080px;margin:0 auto}
-.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;margin-bottom:22px}
-footer h3{color:#fff;font-size:15px;margin:0 0 10px}footer ul{list-style:none;margin:0;padding:0;font-size:14px}
-footer li{margin:5px 0}footer a{color:#b9cfea}footer a:hover{color:#fff}
-.foot-note{border-top:1px solid rgba(255,255,255,.15);padding-top:16px;font-size:13px;text-align:center}
-@media(min-width:720px){.form-row{grid-template-columns:1.5fr 1fr;gap:14px}.form-card{padding:28px}}
-@media(max-width:560px){.topnav{display:none}.hero{padding:34px 14px 76px}.grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}}
+.btn{display:inline-block;background:linear-gradient(120deg,var(--blue),#1d4ed8);color:#fff!important;font-weight:750;padding:12px 19px;border-radius:12px;font-size:14px;box-shadow:0 8px 18px rgba(37,99,235,.32);transition:.25s}
+.btn:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 13px 24px rgba(37,99,235,.4)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:860px;margin:0 auto 8px}
+.stat{background:rgba(255,255,255,.75);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:20px 14px;text-align:center;box-shadow:0 14px 34px rgba(2,20,60,.1)}
+.stat b{display:block;font-size:clamp(28px,5vw,40px);font-weight:920;letter-spacing:-1px;background:linear-gradient(92deg,#0b3f8f,#2563eb 55%,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}
+.stat span{color:var(--mut);font-size:13.5px;font-weight:650}
+.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);margin:26px 0 2px}
+.marquee-in{display:flex;gap:12px;width:max-content;animation:scrollx 30s linear infinite}
+.marquee:hover .marquee-in{animation-play-state:paused}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+.mq{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:750;font-size:14px;white-space:nowrap;box-shadow:0 6px 16px rgba(2,20,60,.06)}
+section.block{margin:42px 0}section.block>h2{font-size:clamp(24px,4.4vw,34px);margin:0 0 8px;font-weight:900;letter-spacing:-.7px}
+section.block>p.lead{color:var(--mut);margin:0 0 20px;max-width:780px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(162px,1fr));gap:14px;perspective:1100px}
+.courier{background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.95);border-radius:22px;padding:22px 14px 19px;text-align:center;color:var(--ink);display:block;box-shadow:0 10px 26px rgba(2,20,60,.07);transform-style:preserve-3d;transition:box-shadow .3s,border-color .3s;will-change:transform;position:relative;overflow:hidden}
+.courier:before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--mx,50%) var(--my,0%),rgba(37,99,235,.13),transparent 62%);opacity:0;transition:opacity .3s;pointer-events:none}
+.courier:hover{box-shadow:0 26px 48px rgba(2,20,60,.18);border-color:#c4d8f5;text-decoration:none}
+.courier:hover:before{opacity:1}
+.avatar{width:58px;height:58px;margin:0 auto 12px;border-radius:17px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:14px;letter-spacing:.3px;box-shadow:0 12px 24px rgba(2,20,60,.25),inset 0 1px 0 rgba(255,255,255,.45);transform:translateZ(34px)}
+.courier .avatar{color:#fff}.courier b{display:block;font-size:15.5px;line-height:1.32;transform:translateZ(22px)}.courier span{color:var(--blue);font-size:13px;font-weight:750;transform:translateZ(16px);display:inline-block}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(228px,1fr));gap:14px;perspective:1000px}
+.step{background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.95);border-radius:22px;padding:24px;box-shadow:0 12px 30px rgba(2,20,60,.08);transition:transform .35s cubic-bezier(.2,1.3,.4,1),box-shadow .35s}
+.step:hover{transform:translateY(-6px) rotateX(3deg);box-shadow:0 24px 44px rgba(2,20,60,.16)}
+.step .num{width:44px;height:44px;border-radius:15px;background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;font-weight:900;font-size:18px;display:grid;place-items:center;margin-bottom:13px;box-shadow:0 12px 24px rgba(37,99,235,.38);transform:rotate(-5deg)}
+.step h3{margin:0 0 7px;font-size:17px}.step p{margin:0;color:var(--mut);font-size:14.5px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(228px,1fr));gap:14px}
+.why-card{border-radius:22px;padding:24px;color:#fff;position:relative;overflow:hidden;box-shadow:0 18px 38px rgba(2,20,60,.2);transition:transform .35s cubic-bezier(.2,1.3,.4,1)}
+.why-card:hover{transform:translateY(-6px)}
+.why-card h3{margin:10px 0 7px;font-size:17.5px}.why-card p{margin:0;font-size:14.5px;color:rgba(255,255,255,.88)}
+.why-card .ic{width:48px;height:48px;border-radius:15px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;backdrop-filter:blur(6px)}
+.w1{background:linear-gradient(145deg,#0b3f8f,#2563eb 60%,#0891b2)}.w2{background:linear-gradient(145deg,#5b21b6,#7c3aed 60%,#db2777)}.w3{background:linear-gradient(145deg,#c2410c,#ff7a00 60%,#f59e0b)}
+.card{background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.95);border-radius:24px;padding:28px;box-shadow:0 14px 36px rgba(2,20,60,.09)}
+.card p{color:#33465c}.card h2{margin-top:0;letter-spacing:-.5px}
+.faq details{background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.95);border-radius:17px;padding:4px 20px;margin-bottom:11px;box-shadow:0 8px 22px rgba(2,20,60,.06);transition:.3s}
+.faq details[open]{box-shadow:0 16px 34px rgba(2,20,60,.13);border-color:#c4d8f5}
+.faq summary{cursor:pointer;font-weight:750;padding:14px 0;list-style:none}.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";float:right;color:var(--orange);font-weight:900;font-size:21px;transition:transform .3s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{margin:0 0 16px;color:#33465c}
+.crumbs{font-size:13.5px;color:#a9c8ff;margin-bottom:2px;font-weight:600}.crumbs a{color:#fff;text-decoration:underline}
+.ad-slot{text-align:center;margin:26px auto;max-width:860px;overflow:hidden}
+footer{background:linear-gradient(180deg,#03142f,#020d24);color:#b9cfea;margin-top:52px;padding:44px 16px 92px;position:relative;overflow:hidden}
+footer:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-200px;top:-320px;background:radial-gradient(circle,rgba(37,99,235,.35),transparent 65%)}
+.foot-in{max-width:1140px;margin:0 auto;position:relative}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:24px;margin-bottom:24px}
+footer h3{color:#fff;font-size:15.5px;margin:0 0 11px}footer ul{list-style:none;margin:0;padding:0;font-size:14px}
+footer li{margin:6px 0}footer a{color:#b9cfea;transition:.2s}footer a:hover{color:#fff;padding-left:3px}
+.foot-note{border-top:1px solid rgba(255,255,255,.14);padding-top:17px;font-size:13px;text-align:center}
+.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;align-items:center;gap:12px;background:rgba(4,18,46,.86);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border:1px solid rgba(255,255,255,.22);border-radius:19px;padding:11px 12px 11px 17px;color:#fff;box-shadow:0 22px 46px rgba(2,13,36,.45);transform:translateY(130%);transition:transform .45s cubic-bezier(.2,1.25,.4,1)}
+.sticky-cta.show{transform:none}
+.sticky-cta b{font-size:14.5px;line-height:1.25;display:block}.sticky-cta small{color:#a9c8ff;font-size:12px}
+.sticky-cta button{margin-left:auto;flex:none;border:0;cursor:pointer;background:linear-gradient(120deg,#ff7a00,#ffb347);color:#fff;font-weight:900;font-size:14.5px;padding:13px 18px;border-radius:13px;box-shadow:0 10px 22px rgba(255,122,0,.45)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,1.15,.4,1)}
+.reveal.in{opacity:1;transform:none}
+@media(min-width:720px){.form-row{grid-template-columns:1.55fr 1fr;gap:15px}.form-card{padding:32px}.stats{grid-template-columns:repeat(4,1fr)}footer{padding-bottom:30px}}
+@media(max-width:719px){.sticky-cta{display:flex}.topnav{display:none}.hero{padding:42px 14px 98px}.grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:11px}.form-card{padding:23px 19px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}.reveal{opacity:1;transform:none}.cube{animation:none;transform:rotateX(-18deg) rotateY(-24deg)}}
 </style></head><body><div class="topbar"><div class="topbar-in"><a class="logo" href="/"><span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><span>cekresi.eu.cc<small>CEK RESI SEMUA EKSPEDISI</small></span></a>
-<nav class="topnav"><a href="/">Beranda</a><a href="/#ekspedisi">Ekspedisi</a><a href="/#cara">Cara Cek Resi</a><a href="/#faq">FAQ</a></nav></div></div><header class="hero"><div class="hero-in"><p class="crumbs"><a href="/">Beranda</a> &rsaquo; Cek Resi AnterAja</p>
+<nav class="topnav"><a href="/">Beranda</a><a href="/#ekspedisi">Ekspedisi</a><a href="/#cara">Cara Cek Resi</a><a href="/#faq">FAQ</a></nav></div></div><header class="hero"><div class="mesh" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div><div class="hero-grid" aria-hidden="true"></div><div class="hero-in"><p class="crumbs"><a href="/">Beranda</a> &rsaquo; Cek Resi AnterAja</p>
 <h1>Cek Resi <span class="hl">AnterAja</span></h1>
 <p class="sub">Lacak paket AnterAja online gratis dengan nomor resi/AWB. Status pengiriman resmi dan terbaru, tanpa login.</p>
-<div class="chips"><span>Gratis</span><span>Tanpa Login</span><span>Status Resmi AnterAja</span></div></div></header><main><div class="form-card"><h2>Cek Resi AnterAja Sekarang</h2><p class="hint">Masukkan nomor resi AnterAja Anda — ekspedisi sudah terpilih otomatis.</p>
+<div class="chips"><span>Gratis</span><span>Tanpa Login</span><span>Status Resmi AnterAja</span></div><div class="cube-scene" aria-hidden="true"><div class="cube"><div class="face f-front">PAKET</div><div class="face f-back">RESI</div><div class="face f-right">LACAK</div><div class="face f-left">KIRIM</div><div class="face f-top">&#9992;</div><div class="face f-bottom">&#128230;</div></div><div class="cube-shadow"></div></div>
+<svg class="route" viewBox="0 0 640 44" fill="none" aria-hidden="true"><path d="M8 34 C 150 4, 300 40, 430 16 S 590 10, 628 22" stroke="#ffb347" stroke-width="2.6" stroke-linecap="round"/><circle cx="8" cy="34" r="5" fill="#22d3ee"/><circle cx="628" cy="22" r="6" fill="#ff7a00"/><path d="M628 10v14M621 17h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></div></header><main><div class="form-card"><h2>Cek Resi AnterAja Sekarang</h2><p class="hint">Masukkan nomor resi AnterAja Anda — ekspedisi sudah terpilih otomatis.</p>
 <div class="form-row"><div><label for="resi">Nomor Resi / AWB</label><div class="input-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input id="resi" placeholder="Contoh: SPXID0123456789" autocomplete="off" inputmode="text" enterkeyhint="search"></div></div>
 <div><label for="exp">Ekspedisi</label><select id="exp"><option value="">Otomatis deteksi ekspedisi</option><option value="jne">JNE</option><option value="jnt">J&amp;T Express</option><option value="sicepat">SiCepat</option><option value="anteraja" selected>AnterAja</option><option value="pos">Pos Indonesia</option><option value="tiki">TIKI</option><option value="ninja">Ninja Xpress</option><option value="lion">Lion Parcel</option><option value="idexpress">ID Express</option><option value="shopee-express">Shopee Express</option><option value="tokopedia">Tokopedia</option><option value="wahana">Wahana</option><option value="grab">GrabExpress</option><option value="gosend">Gojek / GoSend</option><option value="indah">Indah Logistik</option><option value="jnt-cargo">J&amp;T Cargo</option><option value="dakota">Dakota Cargo</option><option value="sentral">Sentral Cargo</option></select></div></div>
 <button class="cta" onclick="cek()">CEK RESI SEKARANG</button>
 <div class="trust"><span>&#10003; Gratis</span><span>&#10003; Tanpa login</span><span>&#10003; Status dari situs resmi ekspedisi</span></div>
 <div id="hasil" aria-live="polite"></div></div>
-<section class="block"><div class="card"><h2>Tentang Cek Resi AnterAja</h2>
+<div class="stats reveal"><div class="stat"><b><span class="count" data-to="18">0</span></b><span>Ekspedisi Terhubung</span></div><div class="stat"><b>100%</b><span>Gratis, Tanpa Biaya</span></div><div class="stat"><b>0</b><span>Login / Daftar Akun</span></div><div class="stat"><b>24/7</b><span>Cek Kapan Saja</span></div></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-in"><span class="mq">&#128230; JNE</span><span class="mq">&#128230; J&amp;T Express</span><span class="mq">&#128230; SiCepat</span><span class="mq">&#128230; AnterAja</span><span class="mq">&#128230; Pos Indonesia</span><span class="mq">&#128230; TIKI</span><span class="mq">&#128230; Ninja Xpress</span><span class="mq">&#128230; Lion Parcel</span><span class="mq">&#128230; ID Express</span><span class="mq">&#128230; Shopee Express</span><span class="mq">&#128230; Tokopedia</span><span class="mq">&#128230; Wahana</span><span class="mq">&#128230; GrabExpress</span><span class="mq">&#128230; GoSend</span><span class="mq">&#128230; Indah Logistik</span><span class="mq">&#128230; J&amp;T Cargo</span><span class="mq">&#128230; Dakota Cargo</span><span class="mq">&#128230; Sentral Cargo</span><span class="mq">&#128230; JNE</span><span class="mq">&#128230; J&amp;T Express</span><span class="mq">&#128230; SiCepat</span><span class="mq">&#128230; AnterAja</span><span class="mq">&#128230; Pos Indonesia</span><span class="mq">&#128230; TIKI</span><span class="mq">&#128230; Ninja Xpress</span><span class="mq">&#128230; Lion Parcel</span><span class="mq">&#128230; ID Express</span><span class="mq">&#128230; Shopee Express</span><span class="mq">&#128230; Tokopedia</span><span class="mq">&#128230; Wahana</span><span class="mq">&#128230; GrabExpress</span><span class="mq">&#128230; GoSend</span><span class="mq">&#128230; Indah Logistik</span><span class="mq">&#128230; J&amp;T Cargo</span><span class="mq">&#128230; Dakota Cargo</span><span class="mq">&#128230; Sentral Cargo</span></div></div><section class="block"><div class="card"><h2>Tentang Cek Resi AnterAja</h2>
 <p>Format nomor resi AnterAja: <strong>14 digit angka diawali 1000</strong>. Nomor resi bisa Anda temukan di struk pengiriman, detail pesanan aplikasi belanja seperti Shopee/Tokopedia, atau dari penjual yang mengirim paket.</p>
 <p>Untuk <strong>cek resi AnterAja</strong>, masukkan nomor resi pada kolom di atas lalu klik tombol cek — Anda diarahkan ke halaman tracking resmi AnterAja untuk melihat status paket terbaru, mulai dari paket diterima, diproses di gudang, dalam perjalanan ke kota tujuan, hingga diterima penerima. Data ditampilkan langsung oleh AnterAja agar selalu akurat.</p>
 <p>Belanja di marketplace lain atau paket dikirim ekspedisi berbeda? Kembali ke <a href="/">cek resi semua ekspedisi</a> untuk deteksi otomatis, atau pilih ekspedisi lain di bawah ini.</p></div></section>
@@ -115,4 +182,40 @@ list.map(function(e){return '<div class="res-item"><span class="avatar" style="b
 '<p><small>Status paket ditampilkan langsung oleh situs resmi ekspedisi agar data selalu akurat dan terbaru. Nomor resi tidak disimpan di situs ini.</small></p></div>';
 box.scrollIntoView({behavior:'smooth',block:'nearest'})}
 document.getElementById('resi').addEventListener('keydown',function(ev){if(ev.key==='Enter')cek()});
+</script><div class="sticky-cta" id="stickyCta"><div><b>Lacak paketmu sekarang</b><small>Gratis &middot; tanpa login &middot; 18 ekspedisi</small></div><button type="button" onclick="keForm()">CEK RESI</button></div>
+<script>
+(function(){
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=window.matchMedia('(pointer: fine)').matches;
+document.querySelectorAll('section.block,.form-card').forEach(function(el){el.classList.add('reveal')});
+if('IntersectionObserver' in window&&!reduce){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+ var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+  var to=+e.target.dataset.to,t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);e.target.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})},{threshold:.5});
+ document.querySelectorAll('.count').forEach(function(el){cio.observe(el)});
+}else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')});
+ document.querySelectorAll('.count').forEach(function(el){el.textContent=el.dataset.to})}
+if(fine&&!reduce){
+ document.querySelectorAll('.courier').forEach(function(card){
+  card.addEventListener('pointermove',function(ev){var r=card.getBoundingClientRect();
+   var x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;
+   card.style.setProperty('--mx',(x*100)+'%');card.style.setProperty('--my',(y*100)+'%');
+   card.style.transform='rotateY('+((x-.5)*17)+'deg) rotateX('+((.5-y)*15)+'deg) translateY(-5px) scale(1.025)'});
+  card.addEventListener('pointerleave',function(){card.style.transform=''});
+ });
+ var hero=document.querySelector('.hero'),blobs=document.querySelectorAll('.blob');
+ if(hero&&blobs.length){hero.addEventListener('pointermove',function(ev){var r=hero.getBoundingClientRect();
+  var x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;
+  blobs.forEach(function(b,i){b.style.translate=(x*(16+i*13))+'px '+(y*(13+i*10))+'px'})})}
+}
+var bar=document.getElementById('stickyCta'),form=document.querySelector('.form-card');
+if(bar){var tick=false;window.addEventListener('scroll',function(){if(tick)return;tick=true;
+ requestAnimationFrame(function(){tick=false;var past=window.scrollY>560;
+  var fr=form?form.getBoundingClientRect():null;
+  var formVisible=fr&&fr.bottom>90&&fr.top<window.innerHeight;
+  bar.classList.toggle('show',past&&!formVisible)})},{passive:true})}
+})();
+function keForm(){var f=document.querySelector('.form-card');if(f)f.scrollIntoView({behavior:'smooth',block:'center'});
+ setTimeout(function(){var i=document.getElementById('resi');if(i)i.focus({preventScroll:true})},650)}
 </script></body></html>
