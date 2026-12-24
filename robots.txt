@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cekresi.eu.cc/sitemap.xml
