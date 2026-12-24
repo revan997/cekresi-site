@@ -8,14 +8,22 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:radial-gradient(1100px 500px at 85% -5%,#dbeafe 0,transparent 60%),radial-gradient(900px 480px at -10% 22%,#ede9fe 0,transparent 55%),var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
 a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 ::selection{background:#fde68a}
-.topbar{position:sticky;top:0;z-index:50;background:rgba(4,18,46,.72);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
-.topbar-in{max-width:1140px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:12px}
-.logo{display:flex;align-items:center;gap:11px;color:#fff;font-weight:850;font-size:20px;letter-spacing:-.3px}.logo:hover{text-decoration:none}
-.logo-mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--orange),#ffb347 55%,#ffd166);display:grid;place-items:center;flex:none;box-shadow:0 10px 24px rgba(255,122,0,.45),inset 0 1px 0 rgba(255,255,255,.5);transform:rotate(-4deg);transition:transform .35s cubic-bezier(.2,1.6,.4,1)}
-.logo:hover .logo-mark{transform:rotate(6deg) scale(1.07)}
-.logo small{display:block;font-size:10.5px;font-weight:700;color:#93c5fd;letter-spacing:1.6px}
-.topnav{margin-left:auto;display:flex;gap:6px;font-size:14px;font-weight:650}
-.topnav a{color:#dbe9ff;padding:8px 14px;border-radius:999px;transition:.25s}.topnav a:hover{background:rgba(255,255,255,.13);color:#fff;text-decoration:none}
+.topbar{position:sticky;top:0;z-index:50;color:#fff;background:linear-gradient(100deg,rgba(2,13,36,.88),rgba(6,42,94,.82) 55%,rgba(11,63,143,.85));backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);box-shadow:0 12px 34px rgba(2,13,36,.35),inset 0 1px 0 rgba(255,255,255,.14)}
+.topbar:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,var(--orange),#ffd166,var(--cyan),var(--violet),var(--orange));background-size:220% 100%;animation:barflow 7s linear infinite}
+@keyframes barflow{to{background-position:220% 0}}
+.topbar-in{max-width:1140px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;position:relative}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;line-height:1.05}.logo:hover{text-decoration:none}
+.logo-mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(140deg,#ff7a00,#ffb347 52%,#ffd166);display:grid;place-items:center;flex:none;position:relative;overflow:hidden;box-shadow:0 12px 28px rgba(255,122,0,.5),inset 0 1px 0 rgba(255,255,255,.65),inset 0 -8px 16px rgba(194,65,12,.35);transform:rotate(-4deg);transition:transform .4s cubic-bezier(.2,1.6,.4,1)}
+.logo-mark:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease}
+.logo:hover .logo-mark{transform:rotate(6deg) scale(1.08)}
+.logo:hover .logo-mark:after{transform:translateX(120%)}
+.brand{font-size:25px;font-weight:900;letter-spacing:-.6px;white-space:nowrap}
+.brand em{font-style:normal;background:linear-gradient(92deg,#ffb347,#ff7a00 55%,#ffd166);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{display:block;margin-top:3px;font-size:9.5px;font-weight:800;color:#9cc4ff;letter-spacing:2.4px}
+.topnav{margin-left:auto;display:flex;align-items:center;gap:2px;font-size:14px;font-weight:650;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.topnav a{color:#dbe9ff;padding:7px 15px;border-radius:999px;transition:.25s;white-space:nowrap}.topnav a:hover{background:rgba(255,255,255,.16);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.topnav a.nav-cta{background:linear-gradient(135deg,var(--orange),#ff9a1f 60%,#ffb347);color:#fff;font-weight:800;box-shadow:0 8px 20px rgba(255,122,0,.45),inset 0 1px 0 rgba(255,255,255,.5)}
+.topnav a.nav-cta:hover{background:linear-gradient(135deg,#ff8a1a,#ffab2e 60%,#ffc266);color:#fff}
 .hero{background:linear-gradient(155deg,#020d24 0%,#062a5e 42%,#0b3f8f 72%,#1557c8 100%);color:#fff;padding:58px 16px 108px;text-align:center;position:relative;overflow:hidden;isolation:isolate}
 .mesh{position:absolute;inset:0;z-index:-1;overflow:hidden}
 .blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.75;will-change:transform}
@@ -129,10 +137,10 @@ footer li{margin:6px 0}footer a{color:#b9cfea;transition:.2s}footer a:hover{colo
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,1.15,.4,1)}
 .reveal.in{opacity:1;transform:none}
 @media(min-width:720px){.form-row{grid-template-columns:1.55fr 1fr;gap:15px}.form-card{padding:32px}.stats{grid-template-columns:repeat(4,1fr)}footer{padding-bottom:30px}}
-@media(max-width:719px){.sticky-cta{display:flex}.topnav{display:none}.hero{padding:42px 14px 98px}.grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:11px}.form-card{padding:23px 19px}}
+@media(max-width:719px){.sticky-cta{display:flex}.topnav{background:none;border:0;box-shadow:none;padding:0}.topnav a:not(.nav-cta){display:none}.topnav a.nav-cta{padding:9px 16px;font-size:13.5px}.brand{font-size:21px}.brand small{font-size:8px;letter-spacing:1.1px}.topbar-in{padding:9px 12px;gap:8px}.logo{gap:9px}.logo-mark{width:42px;height:42px;border-radius:13px}.hero{padding:42px 14px 98px}.grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:11px}.form-card{padding:23px 19px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}.reveal{opacity:1;transform:none}.cube{animation:none;transform:rotateX(-18deg) rotateY(-24deg)}}
-</style></head><body><div class="topbar"><div class="topbar-in"><a class="logo" href="/"><span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><span>cekresi.eu.cc<small>CEK RESI SEMUA EKSPEDISI</small></span></a>
-<nav class="topnav"><a href="/">Beranda</a><a href="/#ekspedisi">Ekspedisi</a><a href="/#cara">Cara Cek Resi</a><a href="/#faq">FAQ</a></nav></div></div><header class="hero"><div class="mesh" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div><div class="hero-grid" aria-hidden="true"></div><div class="hero-in"><span class="badge"><i></i>Lacak Paket Indonesia &mdash; Gratis, Tanpa Login</span>
+</style></head><body><div class="topbar"><div class="topbar-in"><a class="logo" href="/"><span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><span class="brand">Cek <em>Resi</em><small>SEMUA EKSPEDISI INDONESIA</small></span></a>
+<nav class="topnav"><a href="/">Beranda</a><a href="/#ekspedisi">Ekspedisi</a><a href="/#cara">Cara Cek Resi</a><a href="/#faq">FAQ</a><a class="nav-cta" href="/#resi">Cek Sekarang &#8594;</a></nav></div></div><header class="hero"><div class="mesh" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div><div class="hero-grid" aria-hidden="true"></div><div class="hero-in"><span class="badge"><i></i>Lacak Paket Indonesia &mdash; Gratis, Tanpa Login</span>
 <h1>Cek Resi <span class="hl">Semua Ekspedisi</span></h1>
 <p class="sub">Cek resi dan lacak paket JNE, J&T Express, SiCepat, AnterAja, Pos Indonesia, TIKI, Ninja Xpress, Lion Parcel, ID Express, Shopee Express, Shopee Express &amp; lainnya dalam satu tempat. Masukkan nomor resi, status resmi paket langsung tampil.</p>
 <div class="chips"><span>18 Ekspedisi</span><span>Deteksi Otomatis</span><span>Status Resmi &amp; Terbaru</span></div><div class="cube-scene" aria-hidden="true"><div class="cube"><div class="face f-front">PAKET</div><div class="face f-back">RESI</div><div class="face f-right">LACAK</div><div class="face f-left">KIRIM</div><div class="face f-top">&#9992;</div><div class="face f-bottom">&#128230;</div></div><div class="cube-shadow"></div></div>
