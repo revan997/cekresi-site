@@ -1,4 +1,4 @@
-// Monetag service worker — ganti zoneId dengan site cekresi.eu.cc setelah verifikasi di Monetag. JANGAN DIHAPUS.
-self.options={"domain":"3nbf4.com","zoneId":0}
+// Monetag service worker cekresi.eu.cc zoneId 12562224. JANGAN DIHAPUS.
+self.options={"domain":"5gvci.com","zoneId":12562224}
 self.lary=""
-importScripts('https://3nbf4.com/act/files/service-worker.min.js?r=sw')
+importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')
